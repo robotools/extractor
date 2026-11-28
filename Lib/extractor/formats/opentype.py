@@ -362,6 +362,8 @@ def _skimNameIDs(nameIDs, priority):
 
 
 def _extracInfoOS2(source, info):
+    if "OS/2" not in source:
+        return
     os2 = source["OS/2"]
     # openTypeOS2WidthClass
     copyAttr(os2, "usWidthClass", info, "openTypeOS2WidthClass")
